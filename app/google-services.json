@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "995732437650",
+    "project_id": "dainik-express",
+    "storage_bucket": "dainik-express.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995732437650:android:2fdcd086a2e3ba9ed3c44b",
+        "android_client_info": {
+          "package_name": "com.dainikexpress"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuA9UKoZWYtWefVYBkPFyFC088qvnFLc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "দৈনিক এক্সপ্রেস",
+  "description": "দৈনিক এক্সপ্রেস - ব্যক্তিগত আয়, খরচ, বাজার তালিকা, দেনা-পাওনা এবং সঞ্চয় ট্র্যাকার অ্যাপ যা সম্পূর্ণ বাংলা ভাষার সমৃদ্ধ ইন্টারফেসের সাথে ডিজাইন করা হয়েছে।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
